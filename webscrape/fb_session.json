@@ -1,0 +1,134 @@
+{
+  "cookies": [
+    {
+      "name": "datr",
+      "value": "c1u2aZumXK6CZ2ZQDFSZ6ILG",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1808118986.638977,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sb",
+      "value": "c1u2abrPpdgTZHNpdPf1O0Rk",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1808119575.263865,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "wd",
+      "value": "1280x800",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1774164392,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dpr",
+      "value": "1.0000000149011612",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1774164392,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "locale",
+      "value": "th_TH",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1774163768.727097,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "csrftoken",
+      "value": "Z4G0r0AWO646sJwveBrV8L",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1808119203.079484,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "mid",
+      "value": "abZdowALAAFqwz6qAzRhro8R_f6p",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1808119203.079579,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ps_l",
+      "value": "1",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1808119203.72507,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ps_n",
+      "value": "1",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1808119203.72512,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "c_user",
+      "value": "61550575075845",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1805095611.962192,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "presence",
+      "value": "C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1773559593751%2C%22v%22%3A1%7D",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fr",
+      "value": "1pR8DVgMlgJxSWR0V.AWdbvSQERh2NRe-tSLrc9kM5G_5ihYsvKIOpaO02WV5DoniKmAI.Bptl88..AAA.0.0.Bptl88.AWfezXO-NKQr9nmowx_md0tOEHY",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1781335611.962362,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "xs",
+      "value": "32%3AXwo35PU6dALmag%3A2%3A1773559574%3A-1%3A-1%3A%3AAcyoQgoq4xfhjYry8v1pE1BqaBSG9GRTo9dt4J3WEQ",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1805095611.962452,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ]
+}
